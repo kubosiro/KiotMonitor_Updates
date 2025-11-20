@@ -1,0 +1,17 @@
+{
+  "launcher": {
+    "version": "1.0.0",
+    "url": "",
+    "force": false
+  },
+  "core": {
+    "version": "1.0.0",
+    "url": "https://github.com/kubosiro/KiotMonitor_Updates/releases/download/v1.0.0/core_engine.zip",
+    "force": false
+  },
+  "logic": {
+    "version": "1.0.0",
+    "url": "https://github.com/kubosiro/KiotMonitor_Updates/releases/download/v1.0.0/injection.js",
+    "force": true
+  }
+}
